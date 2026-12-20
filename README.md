@@ -12,10 +12,10 @@
 
 1. [Скачайте последнюю версию](https://github.com/unclekara/EventCam/releases/latest) и установите файл `.apk` из раздела **Assets** на телефон с Android 10 или новее.
 2. Подключите телефон к Wi-Fi. Компьютер может быть подключён к тому же роутеру по Wi-Fi или кабелю.
-3. Откройте EventCam, разрешите доступ к камере и нажмите **красный круг**. Разрешите уведомления, чтобы управлять эфиром при заблокированном экране.
+3. Откройте EventCam, разрешите доступ к камере и нажмите **Начать трансляцию** вверху слева. Разрешите уведомления, чтобы управлять эфиром при заблокированном экране.
 4. Нажмите **IP / QR**. В браузере компьютера откройте адрес с телефона целиком, например `http://192.168.1.25:8080`, и введите шестизначный код.
 
-Чтобы завершить эфир, нажмите **красный квадрат** на телефоне или **Остановить** в уведомлении. Закрытие вкладки оставляет трансляцию активной.
+Чтобы завершить эфир, нажмите **Остановить трансляцию** вверху слева или **Остановить** в уведомлении. Закрытие вкладки оставляет трансляцию активной.
 
 ### Управление
 
@@ -23,7 +23,7 @@
 | --- | --- |
 | Настроить видео | Нажмите индикатор FPS справа вверху. Выберите разрешение, частоту кадров и поправку экспозиции. Доступны режимы до 1920×1080 и 60 кадров/с в зависимости от устройства. |
 | Выстроить кадр | Кнопка ↻ переключает камеры. Сетка видна только на телефоне. |
-| Показать фото | Нажмите **Снимок**, затем откройте фото в **Галерее**. Зритель увидит выбранный JPEG. Миниатюры остаются на телефоне. |
+| Показать фото | Нажмите большую белую кнопку внизу по центру. Откройте **Галерею** слева от неё и выберите снимок. Зритель увидит выбранный JPEG. Миниатюры остаются на телефоне. |
 | Рассмотреть детали | В браузере меняйте масштаб колесом мыши или двойным щелчком. Перетаскивайте увеличенное изображение мышью. Клавиша **F** включает и выключает полноэкранный режим. |
 | Удалить фото | Удерживайте миниатюру или нажмите **Удалить снимок** под открытым фото. Удаление требует подтверждения. |
 | Сменить язык | Откройте **☰ → Язык**. На странице ввода кода в браузере язык выбирается отдельно. |
@@ -46,10 +46,10 @@ Take a photo during a stream and open it on the phone to inspect details on a la
 
 1. [Open the latest release](https://github.com/unclekara/EventCam/releases/latest) and install the `.apk` file under **Assets** on a phone running Android 10 or later.
 2. Connect the phone to Wi-Fi. The computer can use Wi-Fi or Ethernet on the same router.
-3. Open EventCam, allow camera access and tap the **red circle**. Allow notifications so you can stop the stream while the phone is locked.
+3. Open EventCam, allow camera access and tap **Start stream** at the top left. Allow notifications so you can stop the stream while the phone is locked.
 4. Tap **IP / QR**. Enter the full address shown on your phone in the desktop browser, for example `http://192.168.1.25:8080`, then enter the six-digit code.
 
-To end the stream, tap the **red square** on the phone or **Stop** in the notification. Closing the browser tab leaves the stream running.
+To end the stream, tap **Stop stream** at the top left or **Stop** in the notification. Closing the browser tab leaves the stream running.
 
 ### Controls
 
@@ -57,7 +57,7 @@ To end the stream, tap the **red square** on the phone or **Stop** in the notifi
 | --- | --- |
 | Adjust video | Tap the FPS display at the top right to select resolution, frame rate and exposure compensation. Available modes depend on the device, up to 1920×1080 and 60 fps. |
 | Frame a shot | Tap ↻ to switch cameras. The grid appears only on the phone. |
-| Show a photo | Tap **Photo**, then open an image in **Gallery**. The viewer sees the selected JPEG. Thumbnails stay on the phone. |
+| Show a photo | Tap the large white button at the bottom center. Open **Gallery** to its left and select a photo. The viewer sees the selected JPEG. Thumbnails stay on the phone. |
 | Inspect details | Use the mouse wheel or double-click to zoom. Drag to pan. Press **F** to toggle fullscreen. |
 | Delete a photo | Long-press a thumbnail or tap **Delete photo** below the open image, then confirm. |
 | Switch languages | Open **☰ → Language**. The browser has its own language selector on the code entry page. |
